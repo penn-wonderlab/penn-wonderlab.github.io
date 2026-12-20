@@ -34,6 +34,7 @@ Teachers participating in KBIN are supported to design and implement knowledge b
 
 -	[SDG lesson designs by teachers - Volume 1](../../file/kbin-lessons-vol1-2023.pdf) (2023)
 -	[SDG lesson designs by teachers - Volume 2](../../file/kbin-lessons-vol2-20240129.pdf) (2024)
+-	[Browse the designs in the Knowledge Building Design Atlas](/kbin-atlas/) (prototype: 12 designs from Volume 1)
 
 ## KB Principles Cards
 
